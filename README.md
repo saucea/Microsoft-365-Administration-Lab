@@ -9,7 +9,7 @@ A hands-on Microsoft 365 administration portfolio project built in a trial tenan
 
 ## Progress
 - [x] Identity, Account, and Exchange Administration
-- [ ] Security and Collaboration
+- [x] Security and Collaboration
 - [ ] Help Desk Simulations and Final Documentation
 
 ## Identity, Account, and Exchange Administration Highlights
