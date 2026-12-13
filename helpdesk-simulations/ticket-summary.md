@@ -1,4 +1,4 @@
-# Day 3 — Ticket closure summary
+# Ticket closure summary
 
 All three controlled troubleshooting exercises were completed and verified.
 
@@ -8,4 +8,4 @@ All three controlled troubleshooting exercises were completed and verified.
 
 ## Documentation quality notes
 
-The tickets distinguish between the reported symptom, the evidence gathered, the root cause, the action taken, and the verification result. INC-009 from Day 1 remains explicitly marked as investigated but not conclusively reproduced. This avoids claiming a resolution that the lab did not verify.
+The tickets distinguish between the reported symptom, the evidence gathered, the root cause, the action taken, and the verification result. INC-009 remains explicitly marked as investigated but not conclusively reproduced. This avoids claiming a resolution that the lab did not verify.
